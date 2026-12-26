@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade - P Palavra</title>
+<style>
+body{font-family:system-ui,sans-serif;line-height:1.6;max-width:720px;margin:0 auto;padding:24px 16px;color:#1c1c1f;background:#fff}
+h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:2rem}
+</style>
+</head>
+<body>
+<h1>Política de Privacidade do P Palavra</h1>
+<p>Última atualização: 25 de dezembro de 2026</p>
+<p>Esta política se aplica ao aplicativo P Palavra (com.ppalavra.mygame), desenvolvido por [SEU NOME OU NOME DE DESENVOLVEDOR].</p>
+
+<h2>Coleta de dados</h2>
+<p>O desenvolvedor não coleta, não recebe e não compartilha dados pessoais por meio do aplicativo. O app não exige cadastro ou login, não exibe anúncios e não usa ferramentas de análise ou rastreamento.</p>
+
+<h2>Dados salvos no aparelho</h2>
+<p>Para o jogo funcionar, o app salva no seu próprio aparelho: estatísticas, recorde, pontos, palavras já jogadas, partida em andamento e preferências (como o modo escuro). O desenvolvedor não tem acesso a essas informações.</p>
+
+<h2>Backup do Android</h2>
+<p>Se o backup do Android estiver ativado, o sistema pode incluir os dados do app no backup da sua Conta Google. Esse processo é controlado por você nas configurações do aparelho e segue a política de privacidade do Google.</p>
+
+<h2>Exclusão dos dados</h2>
+<p>Você pode apagar as estatísticas e o progresso na tela de Configurações. Para apagar todos os dados do aparelho, limpe os dados do app nas configurações do Android ou desinstale-o. Cópias em backup são gerenciadas na sua Conta Google.</p>
+
+<h2>Crianças</h2>
+<p>O app não coleta dados pessoais de usuários de nenhuma idade.</p>
+
+<h2>Alterações</h2>
+<p>Mudanças nesta política serão publicadas nesta página, com a nova data de atualização.</p>
+
+<h2>Contato</h2>
+<p>Dúvidas sobre privacidade: [SEU E-MAIL]</p>
+</body>
+</html>
